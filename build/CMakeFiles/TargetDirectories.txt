@@ -1,0 +1,5 @@
+/home/vikasmishra/qt_project/build/CMakeFiles/ModernCalculator.dir
+/home/vikasmishra/qt_project/build/CMakeFiles/edit_cache.dir
+/home/vikasmishra/qt_project/build/CMakeFiles/rebuild_cache.dir
+/home/vikasmishra/qt_project/build/CMakeFiles/ModernCalculator_autogen_timestamp_deps.dir
+/home/vikasmishra/qt_project/build/CMakeFiles/ModernCalculator_autogen.dir

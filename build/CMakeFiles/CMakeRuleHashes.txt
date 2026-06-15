@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+b8e70508280b366554db705294893186 CMakeFiles/ModernCalculator_autogen
+b8e70508280b366554db705294893186 CMakeFiles/ModernCalculator_autogen_timestamp_deps
+fbe9e3470d6848a60e5c1198b721744a ModernCalculator_autogen/timestamp
